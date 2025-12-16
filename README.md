@@ -1,0 +1,1 @@
+# new.adm_donation_view
